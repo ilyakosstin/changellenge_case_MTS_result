@@ -1,8 +1,8 @@
 from tags_data import simplify_tag_a, simplify_tag_b
 
 # Итоговые упрощенные теги
-# ['soc', 'com', 'liv', 'trans', 'cult', 'recr', 'biz', 'prom', 'gov']
-common_tags = list(simplify_tag_a.values())
+# ['recr', 'gov', 'trans', 'biz', 'liv', 'com', 'soc', 'cult', 'unknown', 'prom']
+common_tags = list(set(simplify_tag_a.values()))
 
 # Получить массив тегов из таблицы А
 def extract_gdf_a_tags(s):
